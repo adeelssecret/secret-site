@@ -12,6 +12,24 @@
 </head>
 <body>
     <div class="app-container">
+        <!-- Login Overlay -->
+        <div id="loginOverlay" class="login-overlay">
+            <div class="glass-card login-card">
+                <h2 class="title">Who are you?</h2>
+                <div id="userSelection">
+                    <button class="primary-btn" onclick="window.selectUser('Adeel')">Adeel</button>
+                    <button class="primary-btn" style="margin-top: 12px;" onclick="window.selectUser('Zoha')">Zoha</button>
+                </div>
+                <div id="passwordSection" style="display: none;">
+                    <p id="passwordPrompt" style="margin-bottom: 12px; color: var(--primary); font-weight: 600;"></p>
+                    <input type="password" id="passwordInput" class="custom-input" placeholder="Enter password">
+                    <button class="primary-btn glow-effect" style="margin-top: 16px;" onclick="window.checkPassword()">Login</button>
+                    <p id="loginError" style="color: #ff3b5c; margin-top: 12px; opacity: 0; font-size: 0.9rem;"></p>
+                    <button class="text-btn" style="margin-top: 12px; background:none; border:none; color:var(--text-muted); cursor:pointer; font-family: 'Outfit';" onclick="window.resetLogin()">Back</button>
+                </div>
+            </div>
+        </div>
+
         <!-- Floating hearts background -->
         <div class="floating-hearts" id="floatingHearts"></div>
 
