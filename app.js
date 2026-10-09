@@ -1,14 +1,14 @@
 import { initializeApp } from "https://www.gstatic.com/firebasejs/10.8.1/firebase-app.js";
 import { getFirestore, collection, addDoc, serverTimestamp } from "https://www.gstatic.com/firebasejs/10.8.1/firebase-firestore.js";
 
-// TODO: Replace with actual Firebase config from Firebase Console
 const firebaseConfig = {
-    apiKey: "YOUR_API_KEY",
-    authDomain: "YOUR_AUTH_DOMAIN",
-    projectId: "YOUR_PROJECT_ID",
-    storageBucket: "YOUR_STORAGE_BUCKET",
-    messagingSenderId: "YOUR_MESSAGING_SENDER_ID",
-    appId: "YOUR_APP_ID"
+  apiKey: "AIzaSyADFM5kQn-CHzD1kAeZSNxTUSsLPdC-JWE",
+  authDomain: "secret-a320b.firebaseapp.com",
+  databaseURL: "https://secret-a320b-default-rtdb.firebaseio.com",
+  projectId: "secret-a320b",
+  storageBucket: "secret-a320b.firebasestorage.app",
+  messagingSenderId: "742744343991",
+  appId: "1:742744343991:web:82e5db943abb533b3a1432"
 };
 
 // Initialize Firebase
@@ -94,7 +94,7 @@ async function requestNotificationPermission() {
         if (permission === 'granted') {
             console.log('Notification permission granted.');
             // Get FCM token
-            const token = await getToken(messaging, { vapidKey: 'YOUR_PUBLIC_VAPID_KEY_HERE' });
+            const token = await getToken(messaging, { vapidKey: 'BFDQNibQiU4syH3tBVRE79dm8joSrUgeejTsVqjmGR0oklgMDP5bWz4U0ppk78-Le5_-ps6KUC-qdkSxYrl5Zio' });
             if (token) {
                 console.log('FCM Token:', token);
                 // Optionally save this token to Firestore so you can send targeted messages to this user

@@ -1,14 +1,14 @@
 importScripts('https://www.gstatic.com/firebasejs/10.8.1/firebase-app-compat.js');
 importScripts('https://www.gstatic.com/firebasejs/10.8.1/firebase-messaging-compat.js');
 
-// TODO: Replace with actual Firebase config
 const firebaseConfig = {
-    apiKey: "YOUR_API_KEY",
-    authDomain: "YOUR_AUTH_DOMAIN",
-    projectId: "YOUR_PROJECT_ID",
-    storageBucket: "YOUR_STORAGE_BUCKET",
-    messagingSenderId: "YOUR_MESSAGING_SENDER_ID",
-    appId: "YOUR_APP_ID"
+  apiKey: "AIzaSyADFM5kQn-CHzD1kAeZSNxTUSsLPdC-JWE",
+  authDomain: "secret-a320b.firebaseapp.com",
+  databaseURL: "https://secret-a320b-default-rtdb.firebaseio.com",
+  projectId: "secret-a320b",
+  storageBucket: "secret-a320b.firebasestorage.app",
+  messagingSenderId: "742744343991",
+  appId: "1:742744343991:web:82e5db943abb533b3a1432"
 };
 
 firebase.initializeApp(firebaseConfig);
